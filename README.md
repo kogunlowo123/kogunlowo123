@@ -8,12 +8,12 @@ Building production-ready, open-source cloud infrastructure and AI agent systems
 
 ## By the Numbers
 
-- **112** public repositories
+- **300+** public repositories
 - **70+** production Terraform modules (AWS, Azure, GCP)
 - **8** MCP servers for Claude/AI integration
 - **8** AI agent categories (AgentForge curriculum)
 - **92** interactive architecture diagram pages
-- **100%** open source, MIT licensed
+- Mostly MIT-licensed; some repositories use Apache-2.0 or a Source Available licence, and a few have no licence file
 
 ---
 
@@ -88,4 +88,4 @@ AWS Solutions Architect Professional · AWS DevOps Engineer Professional · Azur
 
 ---
 
-*All repositories are production-ready, MIT-licensed, and accepting contributions.*
+*Licensing varies by repository (MIT, Apache-2.0, or a Source Available licence; a few have no licence file) — check each repository's LICENSE before use. Contributions are welcome.*
